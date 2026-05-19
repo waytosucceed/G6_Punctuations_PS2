@@ -1,0 +1,40 @@
+{
+  "heading": "G6_Punctuations(writing)",
+  "topics": [
+    {
+      "heading": "Punctuations(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “gravel.”",
+          "text_area": "",
+          "answer": ["The children walked carefully on the path covered with gravel."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “complicated.”",
+          "text_area": "",
+          "answer": ["The puzzle was so complicated that it took me hours to solve."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “spring”, meaning “to jump or move suddenly.”",
+          "text_area": "",
+          "answer": ["The cat will spring onto the table when it hears the sound of food."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Some people believe that allowing pets at school events, such as fairs or open days, would be fun and educational. Others think it could cause problems like allergies or distractions.<br>Write a paragraph of about 150 words giving your opinion on whether pets should be allowed at school events. Clearly choose one side, support your opinion with strong reasons and examples, and respectfully mention the opposite view before concluding.",
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
